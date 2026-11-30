@@ -46,6 +46,7 @@
 
     <!-- Script específico da Página Inicial -->
     <script src="scripts/inicio.js" defer></script>
+    <script src="scripts/destinos.js" defer></script>
 
 </head>
 
@@ -87,61 +88,19 @@
             </div>
         </div>
 
-
-        <section class="filtro">
-            <h2>Escolha sua próxima viagem</h2>
-            <form id="formBusca">
-                <label for="tipoPrograma">Tipo de programa</label>
-            
-                <select id="tipoPrograma" name="categoria">
-                    <option value="todos">Todos os destinos</option>
-                    <option value="natureza">Natureza e cachoeiras</option>
-                    <option value="montanhas">Montanhas e frio</option>
-                    <option value="historia">História e cultura</option>
-                    <option value="gastronomia">Gastronomia e vinícolas</option>
-                    <option value="flores">Flores e turismo rural</option>
-                    <option value="aventura">Aventura e ecoturismo</option>
-                    <option value="descanso">Descanso e águas termais</option>
-                </select>
-            
-                <button type="submit">Buscar</button>
-            </form>
-        </section>
-
+<!-- Grade Pagina inicial Aleatoria -->
         <section class="destaques">
-            <h2>Roteiros em destaque</h2>
-            <div class="cartoes">
-                <article class="cartao">
-                    <img src="imagens/destino1.webp" alt="[descreva]" width="400" height="300" loading="lazy">
-                    <h3>[Nome do destino]</h3>
-                    <p>[distância] · [tempo de viagem]</p>
-                    <p>[custo estimado]</p>
-                    <a href="destinos.html">Ver detalhes</a>
-                </article>
-                <article class="cartao">
-                    <img src="imagens/destino1.webp" alt="[descreva]" width="400" height="300" loading="lazy">
-                    <h3>[Nome do destino]</h3>
-                    <p>[distância] · [tempo de viagem]</p>
-                    <p>[custo estimado]</p>
-                    <a href="destinos.html">Ver detalhes</a>
-                </article>
-                <article class="cartao">
-                    <img src="imagens/destino1.webp" alt="[descreva]" width="400" height="300" loading="lazy">
-                    <h3>[Nome do destino]</h3>
-                    <p>[distância] · [tempo de viagem]</p>
-                    <p>[custo estimado]</p>
-                    <a href="destinos.html">Ver detalhes</a>
-                </article>
-                <article class="cartao">
-                    <img src="imagens/destino1.webp" alt="[descreva]" width="400" height="300" loading="lazy">
-                    <h3>[Nome do destino]</h3>
-                    <p>[distância] · [tempo de viagem]</p>
-                    <p>[custo estimado]</p>
-                    <a href="destinos.html">Ver detalhes</a>
-                </article>
-                <!-- repita o <article> para os outros roteiros -->
+            <h2>Destinos em destaque</h2>
+        
+            <p>
+                Inspire-se e escolha seu próximo destino para
+                uma escapada de fim de semana saindo de São Paulo.
+            </p>
+        
+            <div id="container-destaques" class="container-destaques">
+                <!-- Os três destinos serão inseridos aqui pelo JavaScript -->
             </div>
-        </section>
+        
     </main>
 
     <footer>

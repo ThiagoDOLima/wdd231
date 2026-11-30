@@ -59,7 +59,7 @@
     .destinos-container {
         grid-template-columns: repeat(3, 1fr);
         gap: 25px;
-        padding: 20px;
+        
     }
     
     .cartao-destino img {
@@ -73,6 +73,31 @@
     .cartao-destino:hover {
         transform: translateY(-5px);
     }
+/* ==========================================
+   DESTINOS EM DESTAQUE - TELAS GRANDES
+========================================== */
+
+    .container-destaques {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        /*padding: 20px; */
+        /* max-width: 1200px; */
+        /* margin: 25px auto; */
+    }
+
+    .card-topo img {
+        height: 200px;
+    }
+    
+    .card-destaque {
+        transition: transform 0.3s ease;
+    }
+    
+    .card-destaque:hover {
+        transform: translateY(-5px);
+    }
+    
+   
 }    
 
 @media (min-width: 1024px) {
@@ -84,3 +109,6 @@
         margin: 0 auto;
     }
 }
+
+
+

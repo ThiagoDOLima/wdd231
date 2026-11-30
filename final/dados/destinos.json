@@ -6,7 +6,7 @@
         "distancia": "180 km",
         "tempoViagem": "2h45min",
         "custoEstimado": "R$ 650,00",
-        "linkDetalhes": "detalhes.html?id=1",
+        "linkDetalhes": "detalhes.html?",
         "categoria": "montanhas"
     },
     {
