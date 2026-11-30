@@ -53,7 +53,26 @@
     .filtro,
     .destaques {
         padding: 2rem;
-    }        
+    }
+    
+    /* Pagina Destinos */
+    .destinos-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding: 20px;
+    }
+    
+    .cartao-destino img {
+        height: 200px;
+    }
+    
+    .cartao-destino {
+        transition: transform 0.3s ease;
+    }
+    
+    .cartao-destino:hover {
+        transform: translateY(-5px);
+    }
 }    
 
 @media (min-width: 1024px) {

@@ -90,15 +90,20 @@
 
         <section class="filtro">
             <h2>Escolha sua próxima viagem</h2>
-            <form action="destinos.html">
-                <label for="tipo">Tipo de programa</label>
-                <select id="tipo" name="tipo">
-                    <option value="">Todos</option>
-                    <option value="natureza">Natureza</option>
-                    <option value="historia">História</option>
-                    <option value="gastronomia">Gastronomia</option>
+            <form id="formBusca">
+                <label for="tipoPrograma">Tipo de programa</label>
+            
+                <select id="tipoPrograma" name="categoria">
+                    <option value="todos">Todos os destinos</option>
+                    <option value="natureza">Natureza e cachoeiras</option>
+                    <option value="montanhas">Montanhas e frio</option>
+                    <option value="historia">História e cultura</option>
+                    <option value="gastronomia">Gastronomia e vinícolas</option>
+                    <option value="flores">Flores e turismo rural</option>
+                    <option value="aventura">Aventura e ecoturismo</option>
+                    <option value="descanso">Descanso e águas termais</option>
                 </select>
-                <!-- repita label + select para os outros campos do seu wireframe -->
+            
                 <button type="submit">Buscar</button>
             </form>
         </section>

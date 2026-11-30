@@ -1,82 +1,82 @@
 [
     {
         "id": 1,
-        "imagem": "images/destinos/campos-do-jordao.jpg",
+        "imagem": "https://images.openai.com/static-rsc-4/z9DBpV3jsKzTJGojmbYz6oX5q_c6yMRMxz9mabP118QLDCU3sXTn6RtJMh3S7V5M6H35EcWqw1jYZdEMuZ1-JXfnSH5mtDZu1M5vmdmspgk4K72J61ivHOiH8qIWGOPFGahskg_wgGD0gSrsblpOa-MUkjHT6bFVwZtZZ_EcPYkuugGT01JxhH00URZGP35Z?purpose=fullsize",
         "nome": "Campos do Jordão",
         "distancia": "180 km",
         "tempoViagem": "2h45min",
         "custoEstimado": "R$ 650,00",
         "linkDetalhes": "detalhes.html?id=1",
-        "categoria": "Montanhas e Natureza"
+        "categoria": "montanhas"
     },
     {
         "id": 2,
-        "imagem": "images/destinos/holambra.jpg",
+        "imagem": "https://images.openai.com/static-rsc-4/hS3A8LkssrCdSHgAJADp3ncWomze8I2XqaKUaCVPTgyfYtJ7JynkXAePGoPpu_SiC6DUKDmZX1ONS8KqKJvEyIl3h1ZxX1sYxYVBBPr3Io0Fa-01Lbl7JymDAMIVMfVZ6JvrQVbjUSwH1DHu11fPPS0GhaffcZUurxosTlkZP3wWz1irWJcjpy6TGisdcmRv?purpose=fullsize",
         "nome": "Holambra",
         "distancia": "135 km",
         "tempoViagem": "2h00min",
         "custoEstimado": "R$ 450,00",
         "linkDetalhes": "detalhes.html?id=2",
-        "categoria": "Natureza e Flores"
+        "categoria": "flores"
     },
     {
         "id": 3,
-        "imagem": "images/destinos/sao-roque.jpg",
+        "imagem": "https://images.openai.com/static-rsc-4/N9WrWnR_TnJGNfdAVOtg6Ws1tA8iNiRjdoiB-HUH0G9OBtD-JuJnWlse9cZu_-_X-wtqJT5gGgv-ug4zfwSD4k4ObVR27ciRg5ueMBLmw7w3h5BRjtLrx2rxxgo56HamEsGu6WuuVKjkIkhKE9R0AURCzJPveb1UtE-IQkafgtuj_YKPxuWfUd29_p71o_Xm?purpose=fullsize",
         "nome": "São Roque",
         "distancia": "65 km",
         "tempoViagem": "1h15min",
         "custoEstimado": "R$ 400,00",
         "linkDetalhes": "detalhes.html?id=3",
-        "categoria": "Gastronomia e Lazer"
+        "categoria": "gastronomia"
     },
     {
         "id": 4,
-        "imagem": "images/destinos/socorro.jpg",
+        "imagem": "https://www.melhoresdestinos.com.br/wp-content/uploads/2024/10/socorro-portal.jpg",
         "nome": "Socorro",
         "distancia": "135 km",
         "tempoViagem": "2h15min",
         "custoEstimado": "R$ 550,00",
         "linkDetalhes": "detalhes.html?id=4",
-        "categoria": "Aventura e Natureza"
+        "categoria": "aventura"
     },
     {
         "id": 5,
-        "imagem": "images/destinos/brotas.jpg",
+        "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Entrada_da_Cidade_de_Brotas.jpg/330px-Entrada_da_Cidade_de_Brotas.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
         "nome": "Brotas",
         "distancia": "250 km",
         "tempoViagem": "3h30min",
         "custoEstimado": "R$ 750,00",
         "linkDetalhes": "detalhes.html?id=5",
-        "categoria": "Aventura e Ecoturismo"
+        "categoria": "aventura"
     },
     {
         "id": 6,
-        "imagem": "images/destinos/serra-negra.jpg",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkIqat57JUcT7ZMprzYb0SXCPdAnTes99bNDURxLLJlw&s=10",
         "nome": "Serra Negra",
         "distancia": "150 km",
         "tempoViagem": "2h30min",
         "custoEstimado": "R$ 500,00",
         "linkDetalhes": "detalhes.html?id=6",
-        "categoria": "Montanhas e Compras"
+        "categoria": "descanso"
     },
     {
         "id": 7,
-        "imagem": "images/destinos/atibaia.jpg",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpm7_cr1BP-Vrs0qXticzz7I4VQymOpndVjjbYeg7WQg&s=10",
         "nome": "Atibaia",
         "distancia": "65 km",
         "tempoViagem": "1h10min",
         "custoEstimado": "R$ 400,00",
         "linkDetalhes": "detalhes.html?id=7",
-        "categoria": "Natureza e Descanso"
+        "categoria": "natureza"
     },
     {
         "id": 8,
-        "imagem": "images/destinos/aguas-de-lindoia.jpg",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf7H3BTvt0p6cnvej3GX8zFVaXn8H8KPWFlxKxJTK9lA&s=10",
         "nome": "Águas de Lindóia",
         "distancia": "160 km",
         "tempoViagem": "2h40min",
         "custoEstimado": "R$ 550,00",
         "linkDetalhes": "detalhes.html?id=8",
-        "categoria": "Descanso e Turismo"
+        "categoria": "descanso"
     }
 ]
