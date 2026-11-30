@@ -1,1 +1,124 @@
-<p>Teste Pagina Destino</p>
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rota SP | Escapadas de fim de semana</title>
+    <meta name="description"
+        content="Página Inicial da Rota SP,aquela saida rapida de SP. Junte-se a nós para fortalecer, dando sua sugenstão de rotas.">
+
+    <meta name="author" content="Thiago de Oliveira Lima">
+
+    <!-- Imagem de compartilhamento -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Câmara de Comércio do Capão Redondo">
+    <meta property="og:description"
+        content="Conheça a Câmara de Comércio do Capão Redondo e participe do desenvolvimento dos negócios locais.">
+    <meta property="og:url" content="https://thiagodolima.github.io/wdd231/final/index.html">
+    <meta property="og:image" content="https://thiagodolima.github.io/wdd231/final/imagens/hero-desktop.jpg">
+
+
+    <link rel="canonical" href="https://thiagodolima.github.io/wdd231/final/index.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <title>Rota SP | Destino</title>
+
+    <!-- Ícone na aba do navegador (favicon) -->
+    <link rel="icon" href="imagens/faviconfinal.ico">
+
+    <!-- Google Fonts ok -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Arquivos CSS -->
+    <link rel="stylesheet" href="estilos/normal.css">
+    <link rel="stylesheet" href="estilos/telas-pequenas.css">
+    <link rel="stylesheet" href="estilos/telas-grandes.css">
+
+    <!-- Script específico da Página Inicial -->
+    <script src="scripts/inicio.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="cabecalho">
+            <a class="marca" href="index.html">
+                <img src="imagens/logo1.png" alt="Logo Rota">
+                Rota SP
+            </a>
+
+            <!-- Botão Menu Projeto Final Telas Pequenas-->
+
+            <button id="botao-menu" aria-label="Abrir 
+                menu de navegação" aria-expanded="false" aria-controls="menu-principal">
+                ☰
+            </button>
+
+            <nav id="menu-principal" aria-label="Menu principal">
+                <a href="index.html" class="ativo" aria-current="page">Início</a>
+                <a href="destinos.html">Destinos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <img src="imagens/hero.webp" alt="Saída de São Paulo">
+
+            <div class="hero-cta">
+                <h1>Sua liberdade começa a poucas horas de São Paulo</h1>
+                <a href="destino.html" class="botao-primario">
+                    Escolha seu destino
+                </a>
+            </div>
+        </div>
+
+
+        <section class="filtro">
+            <h2>Escolha sua próxima viagem</h2>
+            <form action="destinos.html">
+                <label for="tipo">Tipo de programa</label>
+                <select id="tipo" name="tipo">
+                    <option value="">Todos</option>
+                    <option value="natureza">Natureza</option>
+                    <option value="historia">História</option>
+                    <option value="gastronomia">Gastronomia</option>
+                </select>
+                <!-- repita label + select para os outros campos do seu wireframe -->
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <!-- Criação do Grade -->
+    </main>
+
+    <footer>
+        <div class="rodape-conteudo">
+            <div>
+                <strong>Rota SP | Escapadas de fim de semana</strong>
+                <p>Capão Redondo — São Paulo, SP</p>
+                <p>Projeto acadêmico WDD 231</p>
+            </div>
+            <img src="imagens/logo1.png" alt="Logo Rota">
+            <div>
+                <p>Desenvolvido por Thiago de Oliveira Lima</p>
+                <p>BYU - Desenvolvimento de Software</p>
+                <p>© <span id="ano-atual"></span> Rota SP</p>
+                <p>Última atualização: <span id="ultima-atualizacao"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "imagem": "images/destinos/campos-do-jordao.jpg",
+        "nome": "Campos do Jordão",
+        "distancia": "180 km",
+        "tempoViagem": "2h45min",
+        "custoEstimado": "R$ 650,00",
+        "linkDetalhes": "detalhes.html?id=1",
+        "categoria": "Montanhas e Natureza"
+    },
+    {
+        "id": 2,
+        "imagem": "images/destinos/holambra.jpg",
+        "nome": "Holambra",
+        "distancia": "135 km",
+        "tempoViagem": "2h00min",
+        "custoEstimado": "R$ 450,00",
+        "linkDetalhes": "detalhes.html?id=2",
+        "categoria": "Natureza e Flores"
+    },
+    {
+        "id": 3,
+        "imagem": "images/destinos/sao-roque.jpg",
+        "nome": "São Roque",
+        "distancia": "65 km",
+        "tempoViagem": "1h15min",
+        "custoEstimado": "R$ 400,00",
+        "linkDetalhes": "detalhes.html?id=3",
+        "categoria": "Gastronomia e Lazer"
+    },
+    {
+        "id": 4,
+        "imagem": "images/destinos/socorro.jpg",
+        "nome": "Socorro",
+        "distancia": "135 km",
+        "tempoViagem": "2h15min",
+        "custoEstimado": "R$ 550,00",
+        "linkDetalhes": "detalhes.html?id=4",
+        "categoria": "Aventura e Natureza"
+    },
+    {
+        "id": 5,
+        "imagem": "images/destinos/brotas.jpg",
+        "nome": "Brotas",
+        "distancia": "250 km",
+        "tempoViagem": "3h30min",
+        "custoEstimado": "R$ 750,00",
+        "linkDetalhes": "detalhes.html?id=5",
+        "categoria": "Aventura e Ecoturismo"
+    },
+    {
+        "id": 6,
+        "imagem": "images/destinos/serra-negra.jpg",
+        "nome": "Serra Negra",
+        "distancia": "150 km",
+        "tempoViagem": "2h30min",
+        "custoEstimado": "R$ 500,00",
+        "linkDetalhes": "detalhes.html?id=6",
+        "categoria": "Montanhas e Compras"
+    },
+    {
+        "id": 7,
+        "imagem": "images/destinos/atibaia.jpg",
+        "nome": "Atibaia",
+        "distancia": "65 km",
+        "tempoViagem": "1h10min",
+        "custoEstimado": "R$ 400,00",
+        "linkDetalhes": "detalhes.html?id=7",
+        "categoria": "Natureza e Descanso"
+    },
+    {
+        "id": 8,
+        "imagem": "images/destinos/aguas-de-lindoia.jpg",
+        "nome": "Águas de Lindóia",
+        "distancia": "160 km",
+        "tempoViagem": "2h40min",
+        "custoEstimado": "R$ 550,00",
+        "linkDetalhes": "detalhes.html?id=8",
+        "categoria": "Descanso e Turismo"
+    }
+]
