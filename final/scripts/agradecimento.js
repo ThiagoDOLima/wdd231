@@ -43,13 +43,12 @@ if (destino || programas.length || pessoas || criancas) {
 
 // Data e hora do envio
 const ts = params.get("timestamp");
-if (ts) {
-    const data = new Date(ts);
-    preencher("r-data", data.toLocaleString("pt-BR", {
-        dateStyle: "short",
-        timeStyle: "short"
-    }));
-}
+const data = ts ? new Date(ts) : new Date();
+
+preencher("r-data", data.toLocaleString("pt-BR", {
+    dateStyle: "short",
+    timeStyle: "short"
+}));
 
 // Mensagem personalizada conforme o assunto
 if (params.get("assunto") === "sugestao" && destino) {
@@ -57,3 +56,29 @@ if (params.get("assunto") === "sugestao" && destino) {
 } else if (params.get("assunto") === "roteiro") {
     preencher("r-resumo", "Recebemos seu pedido de roteiro e vamos responder por e-mail.");
 }
+
+
+// Redirecionamento automático para a página inicial
+const TEMPO_ESPERA = 10; // segundos
+let restante = TEMPO_ESPERA;
+
+const elSegundos = document.getElementById("segundos");
+const elContagem = document.getElementById("contagem");
+const botaoCancelar = document.getElementById("cancelar-redirecionamento");
+
+elSegundos.textContent = restante;
+
+const intervalo = setInterval(() => {
+    restante--;
+    elSegundos.textContent = restante;
+
+    if (restante <= 0) {
+        clearInterval(intervalo);
+        window.location.replace("index.html");
+    }
+}, 1000);
+
+botaoCancelar.addEventListener("click", () => {
+    clearInterval(intervalo);
+    elContagem.textContent = "Redirecionamento cancelado.";
+});
