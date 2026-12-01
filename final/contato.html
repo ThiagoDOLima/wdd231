@@ -41,6 +41,8 @@
     <!-- Script específico da Página Inicial -->
     <script src="scripts/inicio.js" defer></script>
     <script src="scripts/destinos.js" defer></script>
+    <script src="scripts/agradecimento.js" defer></script>
+
 </head>
 
 <body>
@@ -68,22 +70,79 @@
 
     <main>
 
-        <section class="filtro">
-            <h2>Escolha sua próxima viagem</h2>
-            <form action="destinos.html">
-                <label for="tipo">Tipo de programa</label>
-                <select id="tipo" name="tipo">
-                    <option value="">Todos</option>
-                    <option value="natureza">Natureza</option>
-                    <option value="historia">História</option>
-                    <option value="gastronomia">Gastronomia</option>
-                </select>
-                <!-- repita label + select para os outros campos do seu wireframe -->
-                <button type="submit">Buscar</button>
-            </form>
-        </section>
-
-        <p> Criação do Formulário de contato </p>
+    <section class="bloco-formulario">
+        <h1>Fale com a Rota SP</h1>
+        <p>Os campos marcados com * são obrigatórios.</p>
+    
+        <form action="agradecimento.html" method="get">
+    
+            <label>Nome *
+                <input type="text" name="nome" id="nome" autocomplete="name" minlength="2" maxlength="60" required>
+            </label>
+    
+            <label>E-mail *
+                <input type="email" name="email" id="email" autocomplete="email" inputmode="email"
+                    placeholder="nome@email.com.br" maxlength="80" required>
+            </label>
+    
+            <fieldset>
+                <legend>Como podemos ajudar? *</legend>
+                <label class="opcao">
+                    <input type="radio" name="assunto" value="sugestao" checked required>
+                    Sugerir um destino
+                </label>
+                <label class="opcao">
+                    <input type="radio" name="assunto" value="roteiro">
+                    Pedir ajuda com um roteiro
+                </label>
+                <label class="opcao">
+                    <input type="radio" name="assunto" value="outro">
+                    Outro assunto
+                </label>
+            </fieldset>
+    
+            <label>Mensagem *
+                <textarea name="mensagem" id="mensagem" rows="4" minlength="10" maxlength="500" spellcheck="true"
+                    required></textarea>
+            </label>
+    
+            <details>
+                <summary>Detalhes da viagem (opcional)</summary>
+    
+                <label>Destino de interesse
+                    <input type="text" name="destino" id="destino" list="lista-destinos" maxlength="60"
+                        placeholder="Ex.: Campos do Jordão">
+                    <datalist id="lista-destinos">
+                        <option value="Campos do Jordão">
+                        <option value="Paraty">
+                        <option value="Holambra">
+                        <option value="Embu das Artes">
+                        <option value="Ubatuba">
+                    </datalist>
+                </label>
+    
+                <fieldset>
+                    <legend>Tipo de programa</legend>
+                    <label class="opcao"><input type="checkbox" name="programa" value="natureza"> Natureza</label>
+                    <label class="opcao"><input type="checkbox" name="programa" value="historia"> História</label>
+                    <label class="opcao"><input type="checkbox" name="programa" value="gastronomia"> Gastronomia</label>
+                </fieldset>
+    
+                <label>Número de pessoas
+                    <input type="number" name="pessoas" id="pessoas" min="1" max="20" inputmode="numeric" placeholder="2">
+                </label>
+    
+                <label class="opcao">
+                    <input type="checkbox" name="criancas" value="sim">
+                    Viajamos com crianças pequenas
+                </label>
+            </details>
+    
+            <input type="hidden" name="timestamp" id="timestamp">
+    
+            <button type="submit">Enviar mensagem</button>
+        </form>
+    </section>
     </main>
 
     <footer>

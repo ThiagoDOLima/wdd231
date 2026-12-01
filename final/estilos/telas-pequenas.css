@@ -450,3 +450,81 @@ footer h3 {
     text-decoration: none;
     border-radius: 5px;
 }
+
+/* Formulário Pagina Contato */
+
+.bloco-formulario form {
+    display: grid;
+    gap: 1rem;
+    max-width: 600px;
+}
+
+.bloco-formulario label {
+    display: grid;
+    gap: .35rem;
+    font-family: "Roboto", sans-serif;
+}
+
+.bloco-formulario input,
+.bloco-formulario select,
+.bloco-formulario textarea {
+    padding: .6rem;
+    border: 1px solid #2B2D31;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.bloco-formulario input:focus,
+.bloco-formulario select:focus,
+.bloco-formulario textarea:focus {
+    outline: 3px solid #F2B705;
+}
+
+.bloco-formulario .opcao {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.bloco-formulario button {
+    background: #F2B705;
+    color: #2B2D31;
+    border: 0;
+    padding: .8rem 1.2rem;
+    font-family: "Oswald", sans-serif;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Resumo Pagina Agradimento */
+
+.resumo {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: .5rem 1rem;
+}
+
+.resumo dt {
+    font-family: "Oswald", sans-serif;
+    color: #2B2D31;
+}
+
+.resumo dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.resumo>div {
+    display: contents;
+}
+
+/* Quando o bloco estiver vazio se esconder */
+
+.resumo>div {
+    display: contents;
+}
+
+.resumo>div[hidden] {
+    display: none;
+}
