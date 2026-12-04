@@ -453,10 +453,23 @@ footer h3 {
 
 /* Formulário Pagina Contato */
 
+/* O formulário vira um card centralizado */
+.bloco-formulario {
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;    /* <-- isso que centraliza de verdade */
+    background: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    text-align: left;    /* cancela o center que você tem hoje */
+}
+
 .bloco-formulario form {
     display: grid;
     gap: 1rem;
     max-width: 600px;
+    text-align: center;
 }
 
 .bloco-formulario label {
